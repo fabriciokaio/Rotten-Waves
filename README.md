@@ -2,22 +2,25 @@
 
 Rotten Waves é um jogo web de sobrevivência inspirado em Brotato e Survivor.io.
 
-## 🎮 Sobre
+# Versão 
+v0.1.0
+
+## Sobre
 
 Você enfrenta ondas de inimigos em uma arena limitada, coleta experiência, evolui seu personagem e sobrevive o máximo possível.
 
-## 🚀 Tecnologias
+## Tecnologias
 
 - HTML5
 - CSS3
 - JavaScript (ES Modules)
 - Canvas API
 
-## 📌 Status
+## Status
 
 🚧 Em desenvolvimento
 
-## 🛣️ Roadmap
+## Roadmap
 
 ### Sprint 1 ✅
 - [x] Menu principal
