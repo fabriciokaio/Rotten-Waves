@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Rotten Waves</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+
+<body class="bg-black text-white m-0 p-0 overflow-x-hidden">
+
+<div id="screen-menu" class="min-h-screen w-full flex flex-col items-center justify-start sm:justify-center p-4 bg-cover bg-center" style="background-image: url('assets/imagens/ui/background_principal.webp');">
+    
+    <div id="menu-container" class="flex flex-col items-center w-full max-w-[400px]"> 
+        
+        <img src="assets/imagens/ui/logo_principal_meleca.webp" class="logo-image mb-[5vh]"> 
+
+        <div class="flex flex-col items-center gap-[2vh] w-full">
+
+            <button id="btn-play" class="menu-button w-full max-w-[300px] transition-all hover:scale-105 active:scale-95 flex items-center justify-center">
+                <img src="assets/imagens/ui/play.webp" class="max-h-[60px] w-auto object-contain">
+            </button>
+
+            <button id="btn-shop" class="menu-button w-full max-w-[300px] transition-all hover:scale-105 active:scale-95 flex items-center justify-center">
+                <img src="assets/imagens/ui/shop.webp" class="max-h-[60px] w-auto object-contain">
+            </button>
+
+            <button id="btn-settings" class="menu-button w-full max-w-[300px] transition-all hover:scale-105 active:scale-95 flex items-center justify-center">
+                <img src="assets/imagens/ui/settings.webp" class="max-h-[60px] w-auto object-contain">
+            </button>
+        </div>
+
+    </div>
+
+</div>
+
+<div id="transition-layer" class="fixed inset-0 z-50 pointer-events-none overflow-hidden" style="display: none;">
+
+    <img id="gosma-img" src="assets/imagens/ui/gosma.webp" class="w-full h-full object-cover">
+    <div id="fade-layer" class="absolute inset-0 bg-black" style="opacity: 0; transition: opacity 1s ease;"></div>
+
+</div>
+
+<!-- Tela de Loadout escondida inicialmente -->
+<div id="screen-char-select" class="fixed inset-0 w-full h-full bg-cover bg-center z-40" 
+    style="display: none; background-image: url('assets/imagens/ui/loadout.webp');">
+    <!-- Conteúdo do loadout aqui -->
+   <!-- Container que ocupa a tela toda e centraliza o conteúdo -->
+<div class="flex items-center justify-center h-screen w-full">
+    
+    <button class="flex items-center justify-center w-[20vw] min-w-[150px] h-[8vh] bg-contain bg-center bg-no-repeat transition-transform duration-200 hover:scale-110" 
+            style="background-image: url('assets/imagens/ui/botao_amarelo.webp');"
+            id="btn-start">
+        <span class="text-white font-bold text-xl">START</span>
+    </button>
+
+</div>
+
+<!-- O Canvas onde o jogo vai rodar -->
+<canvas id="gameCanvas" class="opacity-0 pointer-events-none fixed top-0 left-0 w-full h-full bg-black"></canvas>
+
+<script type="module" src="JS/main.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,43 @@
+/* Isso garante que o canvas ignore bordas e margens */
+
+#transition-layer {
+    z-index: 50; /* Fica acima de tudo enquanto anima */
+    transition: opacity 1s ease;
+}
+
+#gameCanvas {
+    z-index: 10; /* Fica atrás da camada de transição durante a animação */
+    display: block;
+}
+
+/* Garante que o menu também se adapte */
+#screen-menu {
+    width: 100vw;
+    height: 100vh;
+}
+
+@keyframes escorrer {
+    0% { transform: translateY(-100%); }
+    100% { transform: translateY(0); }
+}
+
+.anim-gosma {
+    animation: escorrer 1.5s ease-in-out forwards;
+}
+
+.fade-in {
+    transition: opacity 1s ease-in-out;
+    opacity: 1;
+}
+
+.fade-out {
+    opacity: 0;
+}
+
+/* Quando a tela for pequena, encolhe o container principal */
+@media (max-height: 650px) {
+    #menu-container {
+        transform: scale(0.8); /* Tudo encolhe para 80% do tamanho original */
+        transform-origin: top center; /* Encolhe a partir do topo */
+    }
+}
